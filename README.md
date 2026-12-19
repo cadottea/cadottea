@@ -8,7 +8,7 @@ I build verification-first tooling — quantitative finance, formal methods, and
 
 [`qcl-native-pack-001`](https://github.com/cadottea/qcl-native-pack-001) — an audited, Lean-compatible engine package for QuantConnect/Lean research workflows, built on systematic ablation of a large mutation-candidate set against historical backtests. All performance figures are historical validation deltas under a fixed research protocol, not live trading results.
 
-**Applied ML.** [`whisper-decoder-control-basin`](https://github.com/cadottea/whisper-decoder-control-basin) — a measured decoder-scoring intervention for whisper.cpp, validated with real cross-model transfer (10–22% relative WER reduction from tiny through medium) at near-constant compute, including the regions where it does *not* help.
+**Applied ML.** [`whisper-decoder-control-basin`](https://github.com/cadottea/whisper-decoder-control-basin) — a measured decoder-scoring intervention for whisper.cpp, validated with real cross-model transfer (11–18% relative WER reduction on hard test subsets, small and medium models) at near-constant compute, including the regions where it does *not* help.
 
 ---
 
